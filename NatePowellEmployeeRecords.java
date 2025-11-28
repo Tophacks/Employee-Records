@@ -6,7 +6,7 @@ package nate.powell.employee.records;
 
 /**
  *
- * @author lorna
+ * @author Nate
  */
 public class NatePowellEmployeeRecords {
 
