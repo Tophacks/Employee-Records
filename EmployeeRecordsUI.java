@@ -9,7 +9,7 @@ import java.awt.Color;
 
 /**
  *
- * @author lorna
+ * @author Nate
  */
 public class EmployeeRecordsUI extends javax.swing.JFrame {
     ArrayList<Employee> employeeRecords = new ArrayList<Employee>();
